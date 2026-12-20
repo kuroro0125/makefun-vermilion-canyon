@@ -1,0 +1,63 @@
+/* VERMILION CANYON GP — page shell. The game itself is canvas-drawn. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(1200px 600px at 50% -10%, #5a2340 0%, rgba(90, 35, 64, 0) 60%),
+    linear-gradient(180deg, #1d0b26 0%, #2a1030 55%, #170818 100%);
+  color: #f6e3c8;
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 18px 12px 10px;
+}
+
+#stage {
+  width: min(1280px, 100%);
+  text-align: center;
+}
+
+#cv {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #2a1030;
+  border: 1px solid rgba(255, 179, 71, 0.45);
+  border-radius: 10px;
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.65),
+    0 0 0 4px rgba(24, 10, 32, 0.85),
+    0 0 42px rgba(255, 122, 61, 0.18);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  cursor: crosshair;
+}
+
+#hint {
+  margin: 10px 0 2px;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: rgba(246, 227, 200, 0.72);
+}
+
+#nojs {
+  color: #ffb347;
+  font-size: 16px;
+}
+
+@media (max-width: 640px) {
+  body { padding: 6px 4px; }
+  #hint { font-size: 11px; }
+  #cv { border-radius: 6px; }
+}
